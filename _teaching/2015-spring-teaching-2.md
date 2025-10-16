@@ -1,20 +1,11 @@
 ---
-title: "Teaching experience 2"
+title: "Generative Artificial Intelligence"
 collection: teaching
-type: "Workshop"
-permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+type: "Postgraduate course"
+permalink: /teaching/generative_ai
+venue: "Department of Computer Science, University College London (UCL)"
+date: 2025-09-25
+location: "London, UK"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
-
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
+I will be a PGTA for the new [Generative Artificial Intelligence](https://www.ucl.ac.uk/module-catalogue/modules/generative-artificial-intelligence-COMP0264) module this year!
